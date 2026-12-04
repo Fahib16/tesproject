@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openstudio.local/schema/entry-points.json",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "NewWorkflow.xaml",
+      "uniqueId": "4c86b3f4-0103-4706-9137-e6c2f27801f4",
+      "input": [],
+      "output": []
+    }
+  ]
+}
